@@ -11,7 +11,7 @@ clang -o slowcat slowcat.c
 ```
 slowcat -s <speed> /path/to/file
 ```
-- <speed> here is numerical value which gets interpreted as chracters per second
+- `<speed>` here is numerical value which gets interpreted as chracters per second
 - also you can pipe into it
 ```
 cat /some/file | slowcat -s <speed>
